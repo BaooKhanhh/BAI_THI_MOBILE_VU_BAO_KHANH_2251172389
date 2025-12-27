@@ -1,0 +1,77 @@
+╔════════════════════════════════════════════════════════════════╗
+║        FLUTTER ONLINE STORE APP - HƯỚNG DẪN CHẠY                ║
+╚════════════════════════════════════════════════════════════════╝
+
+📱 BƯỚC 1: KIỂM TRA ĐIỀU KIỆN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✓ Laravel API đang chạy: php artisan serve
+✓ Flutter SDK cài đặt: flutter --version
+✓ Emulator Android hoặc Physical Device sẵn sàng
+
+🔌 BƯỚC 2: KIẾM IP MÁYCHỦ
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Mở Command Prompt và gõ:
+  ipconfig
+
+Tìm dòng: IPv4 Address . . . . . . . . . . : 192.168.x.x
+
+⚙️ BƯỚC 3: CẬP NHẬT API URL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+File: lib/utils/constants.dart
+Dòng 4:
+
+Nếu dùng Android Emulator (mặc định):
+  static const String baseUrl = 'http://10.0.2.2:8000/api';
+
+Nếu dùng Physical Device trên Local Network:
+  static const String baseUrl = 'http://192.168.x.x:8000/api';
+  (Thay 192.168.x.x bằng IP của bạn)
+
+📦 BƯỚC 4: CÀI ĐẶT
+━━━━━━━━━━━━━━━━━━
+Mở Terminal/Command Prompt:
+  cd flutter_store_app
+  flutter pub get
+
+🚀 BƯỚC 5: CHẠY APP
+━━━━━━━━━━━━━━━━━━
+  flutter run
+
+Hoặc chỉ định device:
+  flutter devices
+  flutter run -d <device_id>
+
+🔐 BƯỚC 6: ĐĂNG NHẬP
+━━━━━━━━━━━━━━━━━━
+Email: customer@example.com
+Password: password123
+
+✅ KIỂM TRA
+━━━━━━━━━━━━━━━━━━
+□ Đăng nhập thành công
+□ Thấy Mã Sinh Viên trong Profile
+□ Duyệt được sản phẩm
+□ Thêm vào giỏ hàng được
+□ Đặt hàng thành công
+□ Xem đơn hàng được
+
+⚠️ TROUBLESHOOTING
+━━━━━━━━━━━━━━━━━━
+Lỗi: Không kết nối API
+  → Kiểm tra API đang chạy: php artisan serve
+  → Kiểm tra IP trong constants.dart
+  → Kiểm tra Firewall cho phép port 8000
+
+Lỗi: Flutter build failed
+  → flutter clean
+  → flutter pub get
+  → flutter run
+
+📞 HỖ TỢ
+━━━━━━━━━━━━━━━━━━
+- Xem README.md để biết thêm
+- Xem SETUP.md để chi tiết
+
+════════════════════════════════════════════════════════════════
+
+🎉 CHỈ 5 BƯỚC - LÀM XONG!

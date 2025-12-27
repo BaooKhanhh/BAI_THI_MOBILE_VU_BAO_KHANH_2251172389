@@ -1,0 +1,30 @@
+# Laravel
+web_api_2251172389/vendor/
+web_api_2251172389/node_modules/
+web_api_2251172389/.env
+web_api_2251172389/storage/*.key
+web_api_2251172389/storage/logs/*.log
+web_api_2251172389/storage/framework/cache/*
+web_api_2251172389/storage/framework/sessions/*
+web_api_2251172389/storage/framework/views/*
+web_api_2251172389/bootstrap/cache/*
+
+# Flutter
+flutter_store_app/.dart_tool/
+flutter_store_app/.flutter-plugins
+flutter_store_app/.flutter-plugins-dependencies
+flutter_store_app/.packages
+flutter_store_app/build/
+flutter_store_app/.pub-cache/
+flutter_store_app/.pub/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
